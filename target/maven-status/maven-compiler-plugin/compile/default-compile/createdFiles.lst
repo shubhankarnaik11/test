@@ -1,0 +1,9 @@
+com/codebaseqa/dto/ApiDtos$QueryRequest.class
+com/codebaseqa/dto/ApiDtos$IngestResponse.class
+com/codebaseqa/config/RetrievalProperties.class
+com/codebaseqa/dto/ApiDtos.class
+com/codebaseqa/CodebaseQaAgentApplication.class
+com/codebaseqa/dto/ApiDtos$StatusResponse.class
+com/codebaseqa/config/IngestionProperties.class
+com/codebaseqa/dto/ApiDtos$QueryResponse.class
+com/codebaseqa/dto/ApiDtos$IngestRequest.class
